@@ -1,11 +1,11 @@
 # Time Switch Wiki
 
-For the time switch mod to work you must make 2 versions of every room where it should be possible to time switch
+For the time switch mod to work you must make 2 versions of every room where it should be possible to time switch (currently trying to time switch in a room that doesn't have a counter-part on the other timeline the game crashes, should be fixed soon)
 
 
 ## Room Name Formats
 
-The rooms must be named in using a specific format
+The rooms must be named in using a specific format, currently the format used can only be change manually in settings - triggers coming when they're ready
 
 the "timeline" refers whether the room is in the past or the present, currently the only accepted characters are `a` and `b`
 
