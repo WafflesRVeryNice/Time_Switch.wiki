@@ -7,11 +7,11 @@ For the time switch mod to work you must make 2 versions of every room where it 
 
 The rooms must be named in using a specific format, currently the format used can only be change manually in settings - triggers coming when they're ready
 
-the "timeline" refers whether the room is in the past or the present, currently the only accepted characters are `a` and `b`
++ The "timeline" refers whether the room is in the past or the present, currently the only accepted characters are `a` and `b`
 
-the "identifier" is the room's unique code which is shared across both timelines, an identifier can be a number `01` `02`, english letters `aa` `ab` or any other unicode character (it is however recommended to use characters found on the qwerty keyboard layout)
++ The "identifier" is the room's unique code which is shared across both timelines, an identifier can be a number `01` `02`, english letters `aa` `ab` or any other unicode character (it is however recommended to use characters found on the qwerty keyboard layout)
 
-the "name" of the room can be whatever you want it to be, it can be as long as you want and it is where any stylegrounds references go when using stylegrounds' `only` and `exclude` properties
++ The "name" of the room can be whatever you want it to be, it can be as long as you want and it is where any stylegrounds references go when using stylegrounds' `only` and `exclude` properties
 
 
 ### Formats
