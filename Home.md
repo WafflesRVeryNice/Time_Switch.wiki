@@ -25,8 +25,8 @@ The rooms must be named in using a specific format, currently the format used ca
 
 *With stylegrounds:*
 
-`a00_s-x_name` `a01_s-x_name` `a02_s-x_name`  
-`b00_s-y_name` `b01_s-y_name` `b02_s-y_name` 
+`a00_name_s-x` `a01_name_s-x` `a02_name_s-x`  
+`b00_name_s-y` `b01_name_s-y` `b02_name_s-y` 
 
 ![Screenshot 2024-12-29 194047](https://github.com/user-attachments/assets/bf815bcc-07e6-4d3e-99b3-99a75cfc436c)
 
