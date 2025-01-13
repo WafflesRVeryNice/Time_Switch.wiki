@@ -2,6 +2,6 @@
 
 [Room Name Formats](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Time-Switch-Wiki)  
 
-[Triggers]
+[Triggers](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers)
 
 [Settings]
