@@ -3,7 +3,7 @@
 For time switch to work rooms must be named in using a specific format and the room name format setting must be set correctly.  
 The room name format setting can be set manually by the user or by the mapper using the Time Switch Control Trigger, this will override the user setting.
 
-+ The "timeline" refers whether the room is in the past or the present, timelines can use any 2 unicode characters (it is however recommended to use characters found on the qwerty keyboard layout), with the exception of `_` and `-` which disable time switch in the room where they are used as the timeline. Also see Legacy Timelines ***(link)***
++ The "timeline" refers whether the room is in the past or the present, timelines can use any 2 unicode characters (it is however recommended to use characters found on the qwerty keyboard layout), with the exception of `_` and `-` which disable time switch in the room where they are used as the timeline. Also see [Legacy Timelines](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Settings#timelines-legacy-timelines).
 
 + The "identifier" is the room's unique code which is shared across both timelines, an identifier can be a number `01` `02`, english letters `aa` `ab` or any other unicode character (it is however recommended to use characters found on the qwerty keyboard layout)
 
