@@ -8,3 +8,9 @@ Simple - `_xxName`
 Clean - `xxxName_`
 
 where `_` is the timeline, `x` is a character in the identifier and `Name` is anything you want it to be.
+
+> [!IMPORTANT]
+> Maps that require time switch to complete must use a [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger) to turn on time switch before the player is required to use it
+
+> [!NOTE]
+> It is highly recommended to tutorialise the time switch mechanic or at least include an input prompt using a tutorial bird
