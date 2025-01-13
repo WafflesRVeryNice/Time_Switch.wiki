@@ -1,4 +1,4 @@
-# Room Name Formats
+## General Information
 
 For time switch to work rooms must be named in using a specific format and the room name format setting must be set correctly.  
 The room name format setting can be set manually by the user or by the mapper using the Time Switch Control Trigger, this will override the user setting.
