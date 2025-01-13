@@ -4,4 +4,4 @@
 
 [Triggers](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers)
 
-[Settings]
+[Settings](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Settings)
