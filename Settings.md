@@ -24,6 +24,10 @@ Options: `automatic detection`, `save to file`, `save to session`
 
 *needs verification
 
-### User Settings
+## User Settings
 
-implemented - wiki coming soon
+The room name format and legacy timelines settings can be changed in the main menu by player for use in maps that don't support time switch but may accidently have room names compatable with the mod (currently the only known occurence of this is in the start of 7A, using simple format with legacy timelines).  
+
+These are user settings which can be overridden by the [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger) (user settings are restored after leaving the map).  
+
+The room name format setting can currently be accessed by players in-game, I plan on making this inaccessable when the setting is changed using the time switch control trigger. For now players are simply warned that changing this may break maps.
