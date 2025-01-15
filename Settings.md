@@ -30,4 +30,4 @@ The room name format and legacy timelines settings can be changed in the main me
 
 These are user settings which can be overridden by the [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger) (user settings are restored after leaving the map).  
 
-The room name format setting can currently be accessed by players in-game, I plan on making this inaccessable when the setting is changed using the time switch control trigger. For now players are simply warned that changing this may break maps.
+The room name format setting can be accessed by player in-game until the setting is changed by the time switch control trigger (if the player changes this setting in game, it will also be saved as their user setting).
