@@ -27,4 +27,6 @@ Triggers Time Switch.
 
 ## Disable Player Input
 
-coming soon
+This trigger disables/enables the player's ability to control time switch. When disabled the player can only time switch by activating a [Switch Timeline Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#switch-timeline).
+
+`Activate` and `Only Once` work identically to their counterparts in the [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger)
