@@ -14,3 +14,21 @@ where `_` is the timeline, `x` is a character in the identifier and `Name` is an
 
 > [!NOTE]
 > It is highly recommended to tutorialise the time switch mechanic or at least include an input prompt using a tutorial bird
+
+## Mapping with Time Switch  
+
+### Map Layout  
+
+coming soon  
+
+### Tutorial bird (birb)  
+
+coming soon  
+
+### Room/Asset Loading  
+
+coming soon  
+
+### oops (what happens when...)
+
+coming soon  
