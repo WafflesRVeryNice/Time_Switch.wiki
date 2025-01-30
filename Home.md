@@ -23,7 +23,7 @@ coming soon
 
 ### Tutorial bird (birb)  
 
-coming soon  
+To display the time switch button prompt in a tutorial bird enter `mod:TimeSwitch/TimeSwitchBind` into the `control` field.
 
 ### Room/Asset Loading  
 
