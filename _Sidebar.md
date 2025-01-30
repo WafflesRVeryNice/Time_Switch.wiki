@@ -1,5 +1,10 @@
 [Home](https://github.com/WafflesRVeryNice/Time_Switch/wiki)  
-\- [Overview](https://github.com/WafflesRVeryNice/Time_Switch/wiki#overview)
+\- [Overview](https://github.com/WafflesRVeryNice/Time_Switch/wiki#overview)  
+\- [Mapping with Time Switch](https://github.com/WafflesRVeryNice/Time_Switch/wiki#mapping-with-time-switch)  
+&nbsp;&nbsp;&nbsp;o [map layout](https://github.com/WafflesRVeryNice/Time_Switch/wiki#map-layout)  
+&nbsp;&nbsp;&nbsp;o [tutorial bird (birb)](https://github.com/WafflesRVeryNice/Time_Switch/wiki#tutorial-bird-birb)  
+&nbsp;&nbsp;&nbsp;o [room/asset loading](https://github.com/WafflesRVeryNice/Time_Switch/wiki#roomasset-loading)  
+&nbsp;&nbsp;&nbsp;o [oops (what happens when...)](https://github.com/WafflesRVeryNice/Time_Switch/wiki#oops-what-happens-when)  
 
 [Room Name Formats](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Room-Name-Formats)  
 \- [General Information](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Room-Name-Formats#general-information)  
