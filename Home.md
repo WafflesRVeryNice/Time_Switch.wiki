@@ -10,16 +10,28 @@ Clean - `xxxName_`
 where `_` is the timeline, `x` is a character in the identifier and `Name` is anything you want it to be.
 
 > [!IMPORTANT]
-> Maps that require time switch to complete must use a [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger) to turn on time switch before the player is required to use it
+> Maps that require time switch to complete must use a [Time Switch Control Trigger](https://github.com/WafflesRVeryNice/Time_Switch/wiki/Triggers#time-switch-control-trigger) to turn on time switch before the player is required to use it  
 
 > [!NOTE]
-> It is highly recommended to tutorialise the time switch mechanic or at least include an input prompt using a tutorial bird
+> It is highly recommended to tutorialise the time switch mechanic or at least include an input prompt using a tutorial bird. See [Tutorial Bird (birb)](https://github.com/WafflesRVeryNice/Time_Switch/wiki#tutorial-bird-birb).  
 
 ## Mapping with Time Switch  
 
 ### Map Layout  
 
-coming soon  
+Time Switch requires 2 versions of each room, simple make the map as normally would and make it again a set number of units away (copy and paste the room and rename it or make a new room and copy & paste the tiles, entities etc).  
+
+In this map the rooms are offset by 200 units, the first room has the default room size (40x23).  
+
+<img src="https://github.com/user-attachments/assets/5ea490d4-da16-45c2-a58e-08e95f5ecc3a" width="478.6" height="305.6">
+
+You may also choose to offset the rooms horizontally (first room uses the default size).  
+
+<img src="https://github.com/user-attachments/assets/1f4b9ed6-c2a9-4410-918a-9cd0354be490" width="478.6" height="305.6">
+
+Time switch is not dependant on room positions, so both of these setups would work with time switch. Even if one is objectively better and it's obviously not the left one.  
+
+<img src="https://github.com/user-attachments/assets/90e9cf03-f081-4d53-b00c-32d245260fbe" width="833.3" height="300">
 
 ### Tutorial bird (birb)  
 
