@@ -41,6 +41,10 @@ To display the time switch button prompt in a tutorial bird enter `mod:TimeSwitc
 
 coming soon  
 
+### Camera
+
+coming soon  
+
 ### oops (what happens when...)
 
 coming soon  
