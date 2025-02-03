@@ -20,9 +20,7 @@ Options: `automatic detection`, `save to file`, `save to session`
 
 `save to file` will save this setting in `SaveData` which is only reset when deleting the save file - this is the recommended option for most maps.
 
-`save to session` will save this setting to `Session` which is where data related to the current playthrough is stored, this is reset on `Return to Map` and `Restart Chapter` and preserved on `Save and Quit` and reloading the level with `F5`*.  
-
-*needs verification
+`save to session` will save this setting to `Session` which is where data related to the current playthrough is stored, this is reset on `Return to Map` and `Restart Chapter` and preserved on `Save and Quit` and reloading the level with `F5`.  
 
 ## User Settings
 
