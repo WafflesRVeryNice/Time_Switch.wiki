@@ -39,7 +39,14 @@ To display the time switch button prompt in a tutorial bird enter `mod:TimeSwitc
 
 ### Room/Asset Loading  
 
-coming soon  
+Time switch works the same as a room transition \- all entities (including triggers) in the previous room (that aren't global/persistent) are unloaded and the entities in the new room are loaded in their default state.  
+
+This means that when time switching back to the other timeline all the entities will be loaded in their default state again.  
+
+*Example:*  
+If the player causes crumble blocks to disappear in one timeline switches to the other, then switches back, the crumble blocks will reappear, this allows players to stay on crumble blocks indefinitely.  
+> [!NOTE]
+> The crumble block doesn't have to disappear since reloading the entity resets the timer.
 
 ### Camera
 
