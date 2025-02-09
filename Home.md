@@ -44,13 +44,18 @@ Time switch works the same as a room transition \- all entities (including trigg
 This means that when time switching back to the other timeline all the entities will be loaded in their default state again.  
 
 *Example:*  
-If the player causes crumble blocks to disappear in one timeline switches to the other, then switches back, the crumble blocks will reappear, this allows players to stay on crumble blocks indefinitely.  
+If the player causes crumble blocks to disappear in one timeline switches to the other, then switches back, the crumble blocks will reappear, this allows players to stay on crumble blocks indefinitely. The crumble block doesn't have to disappear since reloading the entity resets the timer.  
 > [!NOTE]
-> The crumble block doesn't have to disappear since reloading the entity resets the timer.
+> If you want a way to fix this, you can request a trigger to allow entities to persist across time switch
 
 ### Camera
 
-coming soon  
+Camera tagets are unaffected by time switch. If there isn't a camera target trigger in the other room the camera will center on Maddie as it normally would when leaving the trigger and if there is another camera target trigger in the other room it will seamlessly transition to the new target.  
+
+When time switching the player will lose any camera offset that they currently have. The camera will (peacfully) center on Maddie. If there's camera offset trigger in the other room, it'll seamlessly transition to the new offset.
+
+> [!NOTE]
+> If you want a way to fix this, you can request a setting to preserve camera offsets across time switch
 
 ### oops (what happens when...)
 
