@@ -33,9 +33,13 @@ Time switch is not dependant on room positions, so both of these setups would wo
 
 <img src="https://github.com/user-attachments/assets/90e9cf03-f081-4d53-b00c-32d245260fbe" width="833.3" height="300">
 
+---
+
 ### Tutorial bird (birb)  
 
 To display the time switch button prompt in a tutorial bird enter `mod:TimeSwitch/TimeSwitchBind` into the `control` field.
+
+---
 
 ### Room/Asset Loading  
 
@@ -48,6 +52,8 @@ If the player causes crumble blocks to disappear in one timeline switches to the
 > [!NOTE]
 > If you want a way to fix this, you can request a trigger to allow entities to persist across time switch
 
+---
+
 ### Camera
 
 Camera tagets are unaffected by time switch. If there isn't a camera target trigger in the other room the camera will center on Maddie as it normally would when leaving the trigger and if there is another camera target trigger in the other room it will seamlessly transition to the new target.  
@@ -57,6 +63,33 @@ When time switching the player will lose any camera offset that they currently h
 > [!NOTE]
 > If you want a way to fix this, you can request a setting to preserve camera offsets across time switch
 
+---
+
 ### oops (what happens when...)
 
-coming soon  
+***The player time switches on the same frame they die***  
+
+On current patch (1.5.4) this happens:  
+https://youtu.be/h1iU9rryAeE  
+
+In 1.0.0 this would completely softlock the game. You'd float at the y value where you died and be able to move left/right with Ice Movement<sup>TM</sup>. You cannot access the pause menu or die (again) in this state, so the only option is Alt \+ F4 / task-manager end task.  
+
+I have no idea when or how I fixed this.
+
+***The player time switches into tiles***  
+
+Now they're stuck.  
+
+If they are only partially inside the tile(s) they can sometimes dash out.  
+
+If you replace the tiles with a `Crumble Wall On Rumble` block(s) and place a `Rumble` trigger inside them, the block(s) will crumble before the player gets stuck. However `Rumble` triggers all rumble-based blocks in the room, so it may be better to use Sorbet Helper's `Crumble On Flag Block`.  
+
+***The player time switches while hitting a Badeline boss***  
+
+One of 3 things can happen.  
+
+1. nothing  
+
+2. The player retains the slow-motion effect after time switching, the player keeps the effect until they enter another room or time switch (this is as fun as it sounds).  
+
+3. The player retains the glitch effect after time switching, the player keeps the effect until they enter another room or time switch.  
